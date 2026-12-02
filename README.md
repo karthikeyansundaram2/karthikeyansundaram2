@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karthikeyan-s-264320171/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://work.kaivonlabs.com"><img src="https://img.shields.io/badge/Portfolio-work.kaivonlabs.com-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/karthikeyan144/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:karthikeyansundaram2@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://kaivonlabs.com"><img src="https://img.shields.io/badge/Kaivon_Labs-111111?style=flat&logo=googlechrome&logoColor=white" alt="Kaivon Labs" /></a>
   <img src="https://img.shields.io/badge/Chennai,_India-111111?style=flat" alt="Chennai, India" />
