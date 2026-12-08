@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I&#x27;m Karthi. Senior backend engineer. I build backends that stay fast and correct when traffic stops being polite. Open to remote roles.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .8s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}.pu{animation:pu 2s ease-out infinite}@keyframes pu{0%{r:5px;opacity:.9}100%{r:14px;opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="300" rx="20" fill="#0c0c0f"/><rect width="1200" height="300" rx="20" fill="url(#g)"/><rect width="1200" height="300" rx="20" fill="url(#glow)"/><rect x=".5" y=".5" width="1199" height="299" rx="19.5" fill="none" stroke="#26262c"/>
+<g class="up" transform="translate(48,56)"><rect x="0" y="0" width="132" height="132" rx="30" fill="#141418" stroke="#26262c" stroke-width="2"/>
+<path d="M38 30 V102" stroke="#f3f1ea" stroke-width="13" stroke-linecap="round"/>
+<path d="M96 30 L58 66 L96 102" fill="none" stroke="#ff5a1f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58" cy="66" r="7" fill="#f3f1ea"/></g>
+<text x="210" y="118" class="s up" font-size="68" font-weight="700" letter-spacing="-2.6" fill="#f3f1ea" style="animation-delay:.1s">Hi, I'm</text>
+<rect x="404" y="58" width="232" height="80" rx="14" fill="#ff5a1f" class="up" style="animation-delay:.2s"/>
+<text x="420" y="118" class="s up" font-size="68" font-weight="700" letter-spacing="-2.6" fill="#140804" style="animation-delay:.2s">Karthi</text>
+<text x="212" y="178" class="s up" font-size="22" fill="#bdbdc4" style="animation-delay:.3s">Senior backend engineer. I build backends that stay fast when traffic stops being polite.</text>
+<g class="up" style="animation-delay:0.45s"><rect x="214" y="216" width="190" height="36" rx="18" fill="#141418" stroke="#ff5a1f"/><text x="229" y="239" class="m" font-size="14" fill="#f3f1ea">distributed systems</text></g><g class="up" style="animation-delay:0.52s"><rect x="414" y="216" width="106" height="36" rx="18" fill="#141418" stroke="#26262c"/><text x="429" y="239" class="m" font-size="14" fill="#f3f1ea">real-time</text></g><g class="up" style="animation-delay:0.59s"><rect x="529" y="216" width="131" height="36" rx="18" fill="#141418" stroke="#26262c"/><text x="544" y="239" class="m" font-size="14" fill="#f3f1ea">event-driven</text></g><g class="up" style="animation-delay:0.66s"><rect x="670" y="216" width="148" height="36" rx="18" fill="#141418" stroke="#26262c"/><text x="685" y="239" class="m" font-size="14" fill="#f3f1ea">AWS serverless</text></g><g class="up" style="animation-delay:0.73s"><rect x="828" y="216" width="122" height="36" rx="18" fill="#141418" stroke="#26262c"/><text x="843" y="239" class="m" font-size="14" fill="#f3f1ea">AI products</text></g>
+<g class="st"><g transform="rotate(-4 1040 76)"><rect x="890" y="50" width="262" height="52" rx="12" fill="#f3f1ea"/>
+<circle cx="916" cy="76" r="5" fill="#22c55e"/><circle cx="916" cy="76" r="5" fill="none" stroke="#22c55e" stroke-width="2" class="pu"/>
+<text x="932" y="82" class="m" font-size="17" font-weight="700" fill="#0c0c0f">open to remote roles</text></g></g>
+</svg>

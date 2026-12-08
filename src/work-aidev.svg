@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="AI Software Dev (in the works): From an idea to a full working application. A Replit-style dev agent: specialised agents that plan, build and test together LangGraph · multi-agent.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="580" height="250" rx="20" fill="#0c0c0f"/><rect width="580" height="250" rx="20" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="249" rx="19.5" fill="none" stroke="#26262c"/>
+<text x="36" y="66" class="s up" font-size="34" font-weight="700" letter-spacing="-1" fill="#f3f1ea">AI Software Dev</text>
+<g class="up" style="animation-delay:.1s"><rect x="430" y="38" width="114" height="28" rx="14" fill="none" stroke="#8b8b94"/>
+<circle cx="444" cy="52" r="4" fill="#8b8b94"/><text x="454" y="57" class="m" font-size="12" font-weight="700" fill="#8b8b94">IN THE WORKS</text></g>
+<text x="36" y="106" class="s up" font-size="19" font-weight="500" fill="#f3f1ea" style="animation-delay:.15s">From an idea to a full working application</text>
+<text x="36" y="140" class="m" font-size="14" fill="#a4a4ac">A Replit-style dev agent: specialised agents</text>
+<text x="36" y="162" class="m" font-size="14" fill="#a4a4ac">that plan, build and test together</text>
+<line x1="36" y1="190.5" x2="544" y2="190.5" stroke="#26262c"/>
+<text x="36" y="219" class="m" font-size="13" fill="#73737c">LangGraph · multi-agent</text>
+<text x="544" y="219" class="m" font-size="15" font-weight="700" fill="#ff5a1f" text-anchor="end">→</text>
+</svg>

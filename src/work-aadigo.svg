@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="Aadigo (built end to end): Tokenised digital gold, backed 1:1. ERC-20 gold with a Proof-of-Reserve engine and mint guards that enforce reserves ≥ supply Web3 · real-time buy/sell, mint &amp; burn.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="580" height="250" rx="20" fill="#0c0c0f"/><rect width="580" height="250" rx="20" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="249" rx="19.5" fill="none" stroke="#26262c"/>
+<text x="36" y="66" class="s up" font-size="34" font-weight="700" letter-spacing="-1" fill="#f3f1ea">Aadigo</text>
+<g class="up" style="animation-delay:.1s"><rect x="401" y="38" width="143" height="28" rx="14" fill="none" stroke="#ff5a1f"/>
+<circle cx="415" cy="52" r="4" fill="#ff5a1f"/><text x="425" y="57" class="m" font-size="12" font-weight="700" fill="#ff5a1f">BUILT END TO END</text></g>
+<text x="36" y="106" class="s up" font-size="19" font-weight="500" fill="#f3f1ea" style="animation-delay:.15s">Tokenised digital gold, backed 1:1</text>
+<text x="36" y="140" class="m" font-size="14" fill="#a4a4ac">ERC-20 gold with a Proof-of-Reserve engine and</text>
+<text x="36" y="162" class="m" font-size="14" fill="#a4a4ac">mint guards that enforce reserves ≥ supply</text>
+<line x1="36" y1="190.5" x2="544" y2="190.5" stroke="#26262c"/>
+<text x="36" y="219" class="m" font-size="13" fill="#73737c">Web3 · real-time buy/sell, mint &amp; burn</text>
+<text x="544" y="219" class="m" font-size="15" font-weight="700" fill="#ff5a1f" text-anchor="end">→</text>
+</svg>

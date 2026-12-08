@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="Live Avatar (in progress): Real-time talking avatar with voice sync. A lip-synced Indian character driven by Sarvam voice, Tamil-first, self-hosted on cloud GPUs TTS · lip-sync · GPU inference.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="580" height="250" rx="20" fill="#0c0c0f"/><rect width="580" height="250" rx="20" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="249" rx="19.5" fill="none" stroke="#26262c"/>
+<text x="36" y="66" class="s up" font-size="34" font-weight="700" letter-spacing="-1" fill="#f3f1ea">Live Avatar</text>
+<g class="up" style="animation-delay:.1s"><rect x="437" y="38" width="107" height="28" rx="14" fill="none" stroke="#eab308"/>
+<circle cx="451" cy="52" r="4" fill="#eab308"/><text x="461" y="57" class="m" font-size="12" font-weight="700" fill="#eab308">IN PROGRESS</text></g>
+<text x="36" y="106" class="s up" font-size="19" font-weight="500" fill="#f3f1ea" style="animation-delay:.15s">Real-time talking avatar with voice sync</text>
+<text x="36" y="140" class="m" font-size="14" fill="#a4a4ac">A lip-synced Indian character driven by Sarvam voice,</text>
+<text x="36" y="162" class="m" font-size="14" fill="#a4a4ac">Tamil-first, self-hosted on cloud GPUs</text>
+<line x1="36" y1="190.5" x2="544" y2="190.5" stroke="#26262c"/>
+<text x="36" y="219" class="m" font-size="13" fill="#73737c">TTS · lip-sync · GPU inference</text>
+<text x="544" y="219" class="m" font-size="15" font-weight="700" fill="#ff5a1f" text-anchor="end">→</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Numbers from production: live-session latency cut from 200ms to under 5ms, 99% uptime on a serverless fitness platform, 30% more peak launch-day throughput, 40% shorter release cycle.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="300" rx="20" fill="#0c0c0f"/><rect width="1200" height="300" rx="20" fill="url(#g)"/><rect width="1200" height="300" rx="20" fill="url(#glow)"/><rect x=".5" y=".5" width="1199" height="299" rx="19.5" fill="none" stroke="#26262c"/><text x="48" y="72" class="s up" font-size="32" font-weight="700" letter-spacing="-1" fill="#f3f1ea">Numbers from production</text><text x="1152" y="70" class="m up" font-size="14" fill="#73737c" text-anchor="end">10XU · Diagnal · Alter · LeagueX</text><g class="up" style="animation-delay:0.15s"><rect x="48" y="106" width="263" height="156" rx="16" fill="#ff5a1f" stroke="#ff5a1f"/>
+<text x="70" y="176" class="s" font-size="58" font-weight="700" letter-spacing="-2.4" fill="#140804">&lt;5ms</text>
+<text x="70" y="212" class="m" font-size="14" fill="#4a1c0a">live-session latency,</text><text x="70" y="234" class="m" font-size="14" fill="#4a1c0a">down from 200ms</text></g><g class="up" style="animation-delay:0.25s"><rect x="327" y="106" width="263" height="156" rx="16" fill="#141418" stroke="#26262c"/>
+<text x="349" y="176" class="s" font-size="58" font-weight="700" letter-spacing="-2.4" fill="#f3f1ea">99%</text>
+<text x="349" y="212" class="m" font-size="14" fill="#a4a4ac">uptime on a serverless</text><text x="349" y="234" class="m" font-size="14" fill="#a4a4ac">fitness platform</text></g><g class="up" style="animation-delay:0.35s"><rect x="606" y="106" width="263" height="156" rx="16" fill="#141418" stroke="#26262c"/>
+<text x="628" y="176" class="s" font-size="58" font-weight="700" letter-spacing="-2.4" fill="#f3f1ea">+30%</text>
+<text x="628" y="212" class="m" font-size="14" fill="#a4a4ac">peak launch-day</text><text x="628" y="234" class="m" font-size="14" fill="#a4a4ac">throughput</text></g><g class="up" style="animation-delay:0.45s"><rect x="885" y="106" width="263" height="156" rx="16" fill="#141418" stroke="#26262c"/>
+<text x="907" y="176" class="s" font-size="58" font-weight="700" letter-spacing="-2.4" fill="#f3f1ea">−40%</text>
+<text x="907" y="212" class="m" font-size="14" fill="#a4a4ac">release cycle time</text><text x="907" y="234" class="m" font-size="14" fill="#a4a4ac">with new CI/CD</text></g>
+</svg>

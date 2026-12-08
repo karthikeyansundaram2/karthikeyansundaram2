@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Patternwise, open source: learn interviews the way they actually work. 18 DSA pattern visualizers, 130+ lessons across LLD, system design and AI engineering, and an AI mock interviewer.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#18181d"/></pattern>
+<radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="250" rx="20" fill="#0c0c0f"/><rect width="1200" height="250" rx="20" fill="url(#g)"/><rect width="1200" height="250" rx="20" fill="url(#glow)"/><rect x=".5" y=".5" width="1199" height="249" rx="19.5" fill="none" stroke="#26262c"/>
+<text x="48" y="70" class="s up" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f3f1ea">Patternwise</text>
+<g class="up" style="animation-delay:.1s"><rect x="300" y="44" width="148" height="30" rx="15" fill="none" stroke="#22c55e"/><circle cx="318" cy="59" r="4" fill="#22c55e"/>
+<text x="330" y="64" class="m" font-size="13" font-weight="700" fill="#22c55e">OPEN SOURCE</text></g>
+<text x="48" y="112" class="s up" font-size="21" fill="#bdbdc4" style="animation-delay:.15s">Learn interviews the way they actually work: recognise the pattern, watch it run, practise it, defend it.</text>
+<g class="up" style="animation-delay:0.25s"><rect x="48" y="140" width="352" height="74" rx="14" fill="#141418" stroke="#26262c"/>
+<text x="70" y="186" class="s" font-size="30" font-weight="700" letter-spacing="-1" fill="#ff5a1f">18</text>
+<text x="120" y="184" class="m" font-size="14" fill="#a4a4ac">DSA visualizers</text></g><g class="up" style="animation-delay:0.33s"><rect x="420" y="140" width="352" height="74" rx="14" fill="#141418" stroke="#26262c"/>
+<text x="442" y="186" class="s" font-size="30" font-weight="700" letter-spacing="-1" fill="#ff5a1f">130+</text>
+<text x="528" y="184" class="m" font-size="14" fill="#a4a4ac">lessons, LLD to AI eng</text></g><g class="up" style="animation-delay:0.41s"><rect x="792" y="140" width="352" height="74" rx="14" fill="#141418" stroke="#26262c"/>
+<text x="814" y="186" class="s" font-size="30" font-weight="700" letter-spacing="-1" fill="#ff5a1f">AI</text>
+<text x="864" y="184" class="m" font-size="14" fill="#a4a4ac">mock interviewer</text></g>
+</svg>
